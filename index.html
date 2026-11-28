@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEQUUS — Nothing to prove.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="#">AEQUUS</a>
+
+        <nav>
+            <a href="#collection">Collection</a>
+            <a href="#philosophy">Philosophy</a>
+            <a href="#atelier">Atelier</a>
+<a href="#cart">
+    Bag (<span id="cart-count">0</span>)
+</a>
+        </nav>
+    </header>
+
+    <main>
+       <section class="hero">
+
+    <div class="hero-content">
+        <span class="subtitle">
+            PÂTISSERIE D'AUTEUR — 2026
+        </span>
+
+        <h1>Nothing<br>to prove.</h1>
+
+        <p>На границе искусства, архитектуры и вкуса.</p>
+
+        <a class="button" href="#collection">
+            Открыть коллекцию ↗
+        </a>
+    </div>
+
+    <img src="images/hero.jpeg" alt="CLASSICA">
+
+</section>
+
+        <section id="collection">
+
+    <span class="subtitle">EDITION — 001</span>
+    <h2>Collection I.</h2>
+    <p>Objects of taste.</p>
+
+    <div class="catalog">
+
+        <article class="product">
+            <img src="images/class.jpeg" alt="CLASSICA">
+            <span>OBJECT — 001</span>
+            <h3>CLASSICA</h3>
+            <p>Чистота формы.</p>
+        </article>
+
+        <article class="product">
+            <img src="images/contr.jpeg" alt="CONTRAST">
+            <span>OBJECT — 002</span>
+            <h3>CONTRAST</h3>
+            <p>Столкновение противоположностей.</p>
+        </article>
+
+        <article class="product">
+            <img src="images/affect.jpeg" alt="AFFECTUS">
+            <span>OBJECT — 003</span>
+            <h3>AFFECTUS</h3>
+            <p>Архитектура эмоций.</p>
+        </article>
+
+        <article class="product">
+            <img src="images/elix.jpeg" alt="ELIX">
+            <span>OBJECT — 004</span>
+            <h3>ELIX</h3>
+            <p>За пределами привычного.</p>
+        </article>
+
+    </div>
+
+</section>
+
+        <section id="philosophy">
+            <h2>Philosophy.</h2>
+            <p>Form follows feeling.</p>
+        </section>
+
+        <section id="atelier">
+            <h2>Private Atelier.</h2>
+            <p>Искусство индивидуальной формы.</p>
+        </section>
+    </main>
+
+    <footer>© 2026 AEQUUS</footer>
+
+    <dialog id="product-modal">
+
+    <button class="modal-close" aria-label="Закрыть">×</button>
+
+    <img id="modal-image" src="images/class.jpeg" alt="">
+
+    <div class="modal-content">
+
+        <span class="subtitle">AEQUUS — COLLECTION I</span>
+
+        <h2 id="modal-name"></h2>
+
+        <p id="modal-description"></p>
+
+        <p id="modal-flavor"></p>
+
+        <h3 id="modal-price"></h3>
+
+        <button id="add-to-cart" class="button">
+    Добавить в корзину
+</button>
+
+    </div>
+
+</dialog>
+
+    <dialog id="cart-modal">
+
+    <button id="cart-close" class="modal-close">×</button>
+
+    <span class="subtitle">AEQUUS — PRIVATE SELECTION</span>
+
+    <h2>Your bag.</h2>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-summary">
+        <span>TOTAL</span>
+        <h3 id="cart-total">0 BYN</h3>
+    </div>
+
+    <button id="clear-cart" class="button">
+        Очистить корзину
+    </button>
+<button id="checkout-button" class="button">
+    Оформить заказ ↗
+</button>
+</dialog>
+<dialog id="checkout-modal">
+
+    <button id="checkout-close" class="modal-close">×</button>
+
+    <span class="subtitle">AEQUUS — PRIVATE ORDER</span>
+
+    <h2>Your selection.</h2>
+
+    <div id="checkout-items"></div>
+
+    <form id="checkout-form">
+
+        <h3>Personal details.</h3>
+
+        <label>Ваше имя</label>
+        <input type="text" required>
+
+        <label>Номер телефона</label>
+        <input type="tel" placeholder="+375" required>
+
+        <label>Способ получения</label>
+
+        <select id="delivery-method">
+            <option value="pickup">Самовывоз из ателье</option>
+            <option value="delivery">Индивидуальная доставка</option>
+        </select>
+
+        <div id="delivery-address" hidden>
+            <label>Адрес доставки</label>
+            <input id="address-input" type="text">
+        </div>
+
+        <label>Желаемая дата</label>
+        <input type="date" required>
+
+        <label>Пожелания к заказу</label>
+        <textarea rows="3"></textarea>
+
+        <div class="happiness">
+            <label>
+                <input type="checkbox" id="happiness">
+                Добавить щепотку счастья
+            </label>
+
+            <p>Complimentary — 0 BYN</p>
+
+            <div id="happiness-message" hidden>
+                ✧ Happiness added. ✧
+                <p>Счастье не имеет цены.</p>
+            </div>
+        </div>
+
+        <div class="cart-summary">
+            <span>TOTAL</span>
+            <h3 id="checkout-total">0 BYN</h3>
+        </div>
+
+        <button type="submit" class="button">
+            Request your creation ↗
+        </button>
+
+    </form>
+
+    <p id="order-success" hidden>
+        Демонстрационный заказ оформлен.
+        <br>
+        Thank you for choosing AEQUUS.
+    </p>
+
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
